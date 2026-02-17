@@ -93,7 +93,7 @@ python app.py
 
 ## Example output
 
-![output](assets/output.png)
+![output](assets/Output.png)
 
 ## Built With
 
